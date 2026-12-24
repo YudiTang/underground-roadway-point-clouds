@@ -15,4 +15,6 @@ Data for the paper "Site-transferable discontinuity identification of surroundin
 
 Case B in the paper is the public dataset of Deng et al. (2026) and is not included here.
 
-The data are provided for research use. Please cite the paper if you use them.
+## License
+
+The data are released under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0). They may be used, shared and adapted for non-commercial purposes with attribution. Please cite the paper above.
